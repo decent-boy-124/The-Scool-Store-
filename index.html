@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Schol Store | Where Fun Meets Learning!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Fredoka+One&family=Luckiest+Guy&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['"Luckiest Guy"', 'cursive'],
+              display: ['"Bungee Shade"', 'cursive'],
+              sub: ['"Fredoka One"', 'cursive'],
+              body: ['"Nunito"', 'sans-serif'],
+            },
+            colors: {
+              schol: {
+                coral: '#FF6B6B',
+                turquoise: '#4ECDC4',
+                yellow: '#FFD93D',
+                mint: '#95E1D3',
+                pink: '#F38181',
+                green: '#A8E6CF',
+                bg: '#FFFCFE',
+                dark: '#2D3436',
+              }
+            },
+            animation: {
+              'float': 'float 3s ease-in-out infinite',
+              'wiggle': 'wiggle 1s ease-in-out infinite',
+              'rocket': 'rocket 2s ease-in infinite',
+              'pop': 'pop 0.3s ease-out forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              wiggle: {
+                '0%, 100%': { transform: 'rotate(-3deg)' },
+                '50%': { transform: 'rotate(3deg)' },
+              },
+              rocket: {
+                '0%': { transform: 'translateY(0) scale(1)' },
+                '50%': { transform: 'translateY(-5px) scale(1.02)' },
+                '100%': { transform: 'translateY(0) scale(1)' },
+              },
+              pop: {
+                '0%': { transform: 'scale(0.8)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FFFCFE;
+        font-family: 'Nunito', sans-serif;
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      /* Rocket Trail Animation */
+      .rocket-trail {
+        position: absolute;
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 10px;
+        height: 40px;
+        background: linear-gradient(to bottom, #FFD93D, transparent);
+        border-radius: 50%;
+        animation: rocket-fire 0.2s infinite alternate;
+      }
+      @keyframes rocket-fire {
+        from { height: 20px; opacity: 0.8; }
+        to { height: 40px; opacity: 0.4; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
